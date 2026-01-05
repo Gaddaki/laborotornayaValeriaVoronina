@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Valeri — Галерея</title>
+	<link href="https://fonts.googleapis.com/css2?family=Philosopher&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="../../css/style.css">
+
+</head>
+<body>
+    <header class="site-header">
+    <div class="container">
+      <button class="nav-toggle" aria-label="Відкрити меню" aria-controls="main-nav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a class="logo" href="../../index.html#logo">
+        <img src="../../img/logo.png" alt="Логотип готелю">
+        <span>Готель " Valeri "</span>
+      </a>
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li>
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../index.html#logo">Головна</a>
+            </div>
+          </li>
+
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../index.html#rooms" aria-haspopup="true" aria-expanded="false">Номери</a>
+            </div>
+            <ul>
+              <li><a href="../../sait/room/luxe.html">Люкс</a></li>
+              <li><a href="../../sait/room/deluxe.html">Напівлюкс</a></li>
+              <li><a href="../../sait/room/standard.html">Стандарт</a></li>
+              <li><a href="../../sait/room/economy.html">Економ</a></li>
+            </ul>
+          </li>
+
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../index.html#services" aria-haspopup="true" aria-expanded="false">Послуги</a>
+            </div>
+            <ul>
+              <li><a href="../../sait/services/service.html#banya">Лазня</a></li>
+              <li><a href="../../sait/services/service.html#bassein">Басейн</a></li>
+              <li><a href="../../sait/services/service.html#bilyard">Більярд</a></li>
+              <li><a href="../../sait/services/service.html#bar">Наш бар</a></li>
+              <li><a href="../../sait/services/service.html#spa">СПА-центр</a></li>
+              <li><a href="../../sait/services/service.html#fitnes">Фітнес-зал</a></li>
+            </ul>
+          </li>
+
+          <li>
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../sait/gallery/gallery.html">Галерея</a>
+            </div>
+          </li>
+
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../sait/contacts/contact.html" aria-haspopup="true" aria-expanded="false">Контакти</a>
+            </div>
+            <ul>
+              <li><a href="../../sait/contacts/contact.html">Зв'язатися з нами</a></li>
+              <li><a href="../../sait/contacts/request.html">Залишити заявку</a></li>
+              <li><a href="../../sait/contacts/where.html">Де ми</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    <!-- Великий перегляд -->
+    <section class="viewer-section">
+      <div class="viewer">
+        <button class="nav prev" aria-label="Попереднє фото">‹</button>
+        <img src="../../img/service/hotel/hotel1.jpg" alt="Перегляд фото" id="main-image">
+        <button class="nav next" aria-label="Наступне фото">›</button>
+      </div>
+
+    </section>
+
+	<hr class="section-line">
+	
+    <!-- Мініатюри (сетка: 5 в ряд на десктопе) -->
+    <section class="thumbs-section">
+      <h2 class="thumbs-title">Фото нашого комплексу</h2>
+
+      <div class="thumbs-grid" id="thumbsGrid">
+        <!-- Примеры карточек (копируй/дублируй до 40+) -->
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/hotel/hotel1.jpg" alt="Фото 1" data-index="0" data-link="page1.html">
+          <a class="thumb-link" href="page1.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/hotel/hotel2.jpg" alt="Фото 2" data-index="1" data-link="page2.html">
+          <a class="thumb-link" href="page2.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/hotel/hotel3.jpg" alt="Фото 3" data-index="2" data-link="page3.html">
+          <a class="thumb-link" href="page3.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/hotel/hotel4.jpg" alt="Фото 4" data-index="3" data-link="page4.html">
+          <a class="thumb-link" href="page4.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/hotel/hotel5.jpg" alt="Фото 5" data-index="4" data-link="page5.html">
+          <a class="thumb-link" href="page5.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/hotel/hotel6.jpg" alt="Фото 6" data-index="5" data-link="page6.html">
+          <a class="thumb-link" href="page6.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/hotel/hotel7.jpg" alt="Фото 7" data-index="6" data-link="page7.html">
+          <a class="thumb-link" href="page7.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/hotel/hotel8.jpg" alt="Фото 8" data-index="7" data-link="page8.html">
+          <a class="thumb-link" href="page8.html"></a>
+        </div>
+		        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/bar/bar1.jpg" alt="Фото 9" data-index="8" data-link="page9.html">
+          <a class="thumb-link" href="page3.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/spa/spa1.jpg" alt="Фото 4" data-index="9" data-link="page10.html">
+          <a class="thumb-link" href="page4.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/pool/pool2.jpg" alt="Фото 5" data-index="10" data-link="page11.html">
+          <a class="thumb-link" href="page5.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/sport/sport5.jpg" alt="Фото 6" data-index="11" data-link="page12.html">
+          <a class="thumb-link" href="page6.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/bilyard/bil1.jpg" alt="Фото 7" data-index="12" data-link="page13.html">
+          <a class="thumb-link" href="page7.html"></a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/bar/bar6.jpg" alt="Фото 8" data-index="13" data-link="page14.html">
+          <a class="thumb-link" href="page8.html"></a>
+        </div>
+		
+		<div class="thumb-card">
+          <img class="thumb" src="../../img/service/bar/bar7.jpg" alt="Фото 8" data-index="14" data-link="page15.html">
+          <a class="thumb-link" href="page8.html"></a>
+        </div>
+
+        <!-- ... добавь свои до 40+ ...
+             Важно: сохраняй структуру thumb-card > img.thumb + a.thumb-link
+        -->
+      </div>
+    </section>
+	
+	
+	<hr class="section-line">
+	
+	
+    <!-- Мініатюри (сетка: 5 в ряд на десктопе) -->
+    <section class="thumbs-section">
+      <h2 class="thumbs-title">Фото наших номерів</h2>
+
+      <div class="thumbs-grid" id="thumbsGrid">
+        <!-- Примеры карточек (копируй/дублируй до 40+) -->
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/room/luxe/luxe4.jpg" alt="Фото 1" data-index="0" data-link="page1.html">
+          <a class="thumb-link" href="../room/luxe.html">Фото люкс</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/room/luxe/luxe6.jpg" alt="Фото 2" data-index="1" data-link="page2.html">
+          <a class="thumb-link" href="../room/luxe.html">Фото люк</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/room/deluxe/deluxe2.jpg" alt="Фото 3" data-index="2" data-link="page3.html">
+          <a class="thumb-link" href="../room/deluxe.html">Фото напівлюкс</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/room/deluxe/deluxe4.jpg" alt="Фото 4" data-index="3" data-link="page4.html">
+          <a class="thumb-link" href="../room/deluxe.html">Фото напівлюкс</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/room/standart/standart3.jpg" alt="Фото 5" data-index="4" data-link="page5.html">
+          <a class="thumb-link" href="../room/standard.html">Фото стандарт</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/room/standart/standart6.jpg" alt="Фото 6" data-index="5" data-link="page6.html">
+          <a class="thumb-link" href="../room/standard.html">Фото стандарт</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/room/econom/econom6.jpg" alt="Фото 7" data-index="6" data-link="page7.html">
+          <a class="thumb-link" href="../room/economy.html">Фото економ</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/room/econom/econom2.jpg" alt="Фото 8" data-index="7" data-link="page8.html">
+          <a class="thumb-link" href="../room/economy.html">Фото економ</a>
+        </div>
+		
+        <!-- ... добавь свои до 40+ ...
+             Важно: сохраняй структуру thumb-card > img.thumb + a.thumb-link
+        -->
+      </div>
+    </section>
+	
+	<hr class="section-line">
+	
+	
+    <!-- Мініатюри (сетка: 5 в ряд на десктопе) -->
+    <section class="thumbs-section">
+      <h2 class="thumbs-title">Наші послуги відпочинку</h2>
+
+      <div class="thumbs-grid" id="thumbsGrid">
+        <!-- Примеры карточек (копируй/дублируй до 40+) -->
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/bar/bar4.jpg" alt="Фото 1" data-index="0" data-link="page1.html">
+          <a class="thumb-link" href="../../sait/services/service.html">Подивитися всі наші пропозиції відпочинку</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/pool/pool2.jpg" alt="Фото 2" data-index="1" data-link="page2.html">
+          <a class="thumb-link" href="../../sait/services/service.html">Подивитися всі наші пропозиції відпочинку</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/spa/spa2.jpg" alt="Фото 3" data-index="2" data-link="page3.html">
+          <a class="thumb-link" href="../../sait/services/service.html">Подивитися всі наші пропозиції відпочинку</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/bilyard/bil2.jpg" alt="Фото 4" data-index="3" data-link="page4.html">
+          <a class="thumb-link" href="../../sait/services/service.html">Подивитися всі наші пропозиції відпочинку</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/bar/bar5.jpg" alt="Фото 5" data-index="4" data-link="page5.html">
+          <a class="thumb-link" href="../../sait/services/service.html">Подивитися всі наші пропозиції відпочинку</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/spa/spa3.jpg" alt="Фото 6" data-index="5" data-link="page6.html">
+          <a class="thumb-link" href="../../sait/services/service.html">Подивитися всі наші пропозиції відпочинку</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/sport/sport6.jpg" alt="Фото 7" data-index="6" data-link="page7.html">
+          <a class="thumb-link" href="../../sait/services/service.html">Подивитися всі наші пропозиції відпочинку</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/hotel/hotel4.jpg" alt="Фото 8" data-index="7" data-link="page8.html">
+          <a class="thumb-link" href="../../sait/services/service.html">Подивитися всі наші пропозиції відпочинку</a>
+        </div>
+		
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/banya/ba2.jpg" alt="Фото 9" data-index="8" data-link="page8.html">
+          <a class="thumb-link" href="../../sait/services/service.html">Подивитися всі наші пропозиції відпочинку</a>
+        </div>
+
+        <div class="thumb-card">
+          <img class="thumb" src="../../img/service/bar/bar7.jpg" alt="Фото 10" data-index="9" data-link="page9.html">
+          <a class="thumb-link" href="../../sait/services/service.html">Подивитися всі наші пропозиції відпочинку</a>
+        </div>
+
+        <!-- ... добавь свои до 40+ ...
+             Важно: сохраняй структуру thumb-card > img.thumb + a.thumb-link
+        -->
+      </div>
+    </section>
+  </main>
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <h3>Готель " Valeri "</h3>
+      <p>Місце, де комфорт і затишок зустрічаються кожного дня.</p>
+    </div>
+
+    <div class="footer-center">
+      <ul class="footer-nav">
+        <li><a href="../../index.html#logo">Головна</a></li>
+        <li><a href="../../sait/services/service.html">Послуги</a></li>
+        <li><a href="../../sait/contacts/contact.html">Контакти</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-right">
+      <p>Телефон: <a href="tel:+380001234567">+38 (000) 123-45-67</a></p>
+      <p>Email: <a href="mailto:info@hotel-example.com">info@hotel-example.com</a></p>
+    </div>
+  </div>
+
+  <hr class="footer-line">
+
+  <div class="footer-bottom">
+    <p>© 2025 Готель " Valeri ". Усі права захищено.</p>
+    <p>Розроблено для навчальної лабораторної роботи</p>
+  </div>
+</footer>
+
+
+
+
+
+<!-- === Модальне вікно === -->
+<div class="modal" id="modal">
+  <div class="modal-inner" role="dialog" aria-modal="true" aria-label="Перегляд фото">
+    
+    <!-- Кнопка закриття -->
+    <button class="modal-close" id="modalClose" aria-label="Закрити">✕</button>
+
+    <!-- Стрілки навігації в середині модального вікна -->
+
+    <!-- Фото -->
+    <img id="modalImage" src="" alt="Повний розмір">
+
+    <!-- Кнопки перемикання у нижній частині модального вікна -->
+    <div class="modal-controls">
+      <button class="modal-switch modal-switch-prev" aria-label="Переглянути попереднє фото">
+        <i class="fa-solid fa-arrow-left"></i>
+        <span>Попереднє</span>
+      </button>
+      <button class="modal-switch modal-switch-next" aria-label="Переглянути наступне фото">
+        <span>Наступне</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+
+    <!-- Посилання на сторінку фото -->
+    <a id="modalLink" class="modal-link" href="#"></a>
+  </div>
+</div>
+
+<script src="../../js/scrol.js"></script>
+<script src="../../js/gelleri.js"></script>
+</body>
+</html>

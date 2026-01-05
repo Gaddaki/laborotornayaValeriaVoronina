@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Valeri — Послуги</title>
+	<link href="https://fonts.googleapis.com/css2?family=Philosopher&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+	<!-- Подключение внешнего CSS файла -->
+	<link rel="stylesheet" href="../../css/style.css">
+
+
+</head>
+<body>
+    <header class="site-header">
+    <div class="container">
+      <button class="nav-toggle" aria-label="Відкрити меню" aria-controls="main-nav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a class="logo" href="../../index.html#logo">
+        <img src="../../img/logo.png" alt="Логотип готелю">
+        <span>Готель " Valeri "</span>
+      </a>
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li>
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../index.html#logo">Головна</a>
+            </div>
+          </li>
+
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../index.html#rooms" aria-haspopup="true" aria-expanded="false">Номери</a>
+            </div>
+            <ul>
+              <li><a href="../../sait/room/luxe.html">Люкс</a></li>
+              <li><a href="../../sait/room/deluxe.html">Напівлюкс</a></li>
+              <li><a href="../../sait/room/standard.html">Стандарт</a></li>
+              <li><a href="../../sait/room/economy.html">Економ</a></li>
+            </ul>
+          </li>
+
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../index.html#services" aria-haspopup="true" aria-expanded="false">Послуги</a>
+            </div>
+            <ul>
+              <li><a href="../../sait/services/service.html#banya">Лазня</a></li>
+              <li><a href="../../sait/services/service.html#bassein">Басейн</a></li>
+              <li><a href="../../sait/services/service.html#bilyard">Більярд</a></li>
+              <li><a href="../../sait/services/service.html#bar">Наш бар</a></li>
+              <li><a href="../../sait/services/service.html#spa">СПА-центр</a></li>
+              <li><a href="../../sait/services/service.html#fitnes">Фітнес-зал</a></li>
+            </ul>
+          </li>
+
+          <li>
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../sait/gallery/gallery.html">Галерея</a>
+            </div>
+          </li>
+
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../sait/contacts/contact.html" aria-haspopup="true" aria-expanded="false">Контакти</a>
+            </div>
+            <ul>
+              <li><a href="../../sait/contacts/contact.html">Зв'язатися з нами</a></li>
+              <li><a href="../../sait/contacts/request.html">Залишити заявку</a></li>
+              <li><a href="../../sait/contacts/where.html">Де ми</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+
+<main class="content-sections">
+
+  <!-- Вступ -->
+  <section class="intro-section" id="intro">
+    <div class="container ">
+      <h1>Відпочинок, що запам’ятається</h1>
+      <p>
+        Готель “ Valeri ” — це не лише комфортні номери й смачна кухня, а справжня територія для повноцінного відпочинку.
+        Ми подбали про те, щоб кожен наш гість знайшов заняття до душі: від спокійного релаксу у СПА до активних розваг
+        у фітнес-залі чи біля басейну.
+      </p>
+      <p>Це місце, де відпочинок має обличчя радості 🌿</p>
+
+    </div>
+  </section>
+
+	<!-- Лазня -->
+	<section id="banya" class="service-section">
+	  <div class="container service-content fade-element">
+		<div class="service-image" 
+			 style="background-image:url('../../img/service/banya/ba4.jpg');" 
+			 data-gallery="banya"></div>
+		<div class="service-text">
+		  <h2>Лазня — джерело тепла і здоров’я</h2>
+		  <p>
+			Традиційна баня у готелі “ Valeri ” — це справжній ритуал очищення тіла і душі.
+			Натуральне дерево, м’яке світло й аромат ефірних олій створюють атмосферу спокою.
+		  </p>
+		  <a href="#" class="btn btn-size-ser" data-gallery="banya">Більше фото</a>
+		</div>
+	  </div>
+	</section>
+
+	<!-- Басейн -->
+	<section id="bassein" class="service-section alt">
+	  <div class="container service-content reverse fade-element">
+		<div class="service-image" 
+			 style="background-image:url('../../img/service/pool/pool2.jpg');" 
+			 data-gallery="bassein"></div>
+		<div class="service-text">
+		  <h2>Басейн — гармонія руху і спокою</h2>
+		  <p>
+			Наш басейн — це місце, де зливаються енергія і релакс. Простора зала, чиста вода з фільтрацією найвищого рівня
+			та комфортна температура роблять купання справжнім задоволенням.
+		  </p>
+		  <a href="#" class="btn btn-size-ser" data-gallery="bassein">Більше фото</a>
+		</div>
+	  </div>
+	</section>
+
+	<!-- Більярд -->
+	<section id="bilyard" class="service-section">
+	  <div class="container service-content fade-element">
+		<div class="service-image" 
+			 style="background-image:url('../../img/service/bilyard/bil1.jpg');" 
+			 data-gallery="bilyard"></div>
+		<div class="service-text">
+		  <h2>Більярд — стильний відпочинок у компанії</h2>
+		  <p>
+			Затишне освітлення, м’які крісла, дерев’яні столи й спокійна музика створюють ідеальну атмосферу для гри.
+		  </p>
+		  <a href="#" class="btn btn-size-ser" data-gallery="bilyard">Більше фото</a>
+		</div>
+	  </div>
+	</section>
+
+	<!-- Бар -->
+	<section id="bar" class="service-section alt">
+	  <div class="container service-content reverse fade-element">
+		<div class="service-image" 
+			 style="background-image:url('../../img/service/bar/bar3.jpg');" 
+			 data-gallery="bar"></div>
+		<div class="service-text">
+		  <h2>Бар — атмосфера гарного настрою</h2>
+		  <p>
+			Наш бар — це серце вечірнього життя готелю. Тут панує тепла атмосфера, де приємно поспілкуватися,
+			послухати музику або провести романтичний вечір.
+		  </p>
+		  <a href="#" class="btn btn-size-ser" data-gallery="bar">Більше фото</a>
+		</div>
+	  </div>
+	</section>
+
+	<!-- СПА -->
+	<section id="spa" class="service-section">
+	  <div class="container service-content fade-element">
+		<div class="service-image" 
+			 style="background-image:url('../../img/service/spa/spa4.jpg');" 
+			 data-gallery="spa"></div>
+		<div class="service-text">
+		  <h2>СПА-центр — відновлення гармонії</h2>
+		  <p>
+			СПА-центр “ Valeri ” — це простір для повного розслаблення.
+			Масаж, аромотерапія, обгортання та догляд за тілом.
+		  </p>
+		  <a href="#" class="btn btn-size-ser" data-gallery="spa">Більше фото</a>
+		</div>
+	  </div>
+	</section>
+
+	<!-- Фітнес -->
+	<section id="fitnes" class="service-section alt">
+	  <div class="container service-content reverse fade-element">
+		<div class="service-image" 
+			 style="background-image:url('../../img/service/sport/sport2.jpg');" 
+			 data-gallery="fitnes"></div>
+
+		<div class="service-text">
+		  <h2>Фітнес-зал — енергія руху</h2>
+		  <p>
+			Сучасні тренажери, свіже повітря і мотиваційна атмосфера.
+			Ідеальне місце для підтримання форми.
+		  </p>
+		  <a href="#" class="btn btn-size-ser" data-gallery="fitnes">Більше фото</a>
+		</div>
+	  </div>
+	</section>
+
+
+  <!-- Завершення -->
+<section class="outro-section">
+  <div class="container fade-element">
+    <h2>Місце, де хочеться залишитися</h2>
+    <p>
+      Готель “ Valeri ” — це більше, ніж просто місце для ночівлі. Це світ відпочинку, де кожна деталь продумана з любов’ю.
+    </p>
+  </div>
+  <a href="../../sait/contacts/contact.html" class="btn fade-element btn-size-ser">Звязатись з нами</a>
+</section>
+</main>
+
+
+<!-- === МОДАЛЬНЕ ВІКНО ДЛЯ ГАЛЕРЕЇ === -->
+<div class="modal" id="serviceModal">
+  <div class="modal-inner service-modal-inner" role="dialog" aria-modal="true" aria-label="Перегляд фото">
+    <button class="modal-close" id="modalClose" aria-label="Закрити">✕</button>
+    <img id="modalImage" src="" alt="Фото послуги">
+    <div class="modal-dots" id="modalDots"></div>
+    <button class="modal-nav prev">‹</button>
+    <button class="modal-nav next">›</button>
+  </div>
+</div>
+
+
+
+  <!-- === ПОДВАЛ === -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <h3>Готель " Valeri "</h3>
+        <p>Місце, де комфорт і затишок зустрічаються кожного дня.</p>
+      </div>
+
+    <div class="footer-center">
+      <ul class="footer-nav">
+        <li><a href="../../index.html#logo">Головна</a></li>
+        <li><a href="../../sait/services/service.html">Послуги</a></li>
+        <li><a href="../../sait/contacts/contact.html">Контакти</a></li>
+      </ul>
+    </div>
+
+      <div class="footer-right">
+        <p>Телефон: <a href="tel:+380001234567">+38 (000) 123-45-67</a></p>
+        <p>Email: <a href="mailto:info@hotel-example.com">info@hotel-example.com</a></p>
+      </div>
+    </div>
+
+    <hr class="footer-line">
+
+    <div class="footer-bottom">
+      <p>© 2025 Готель " Valeri ". Усі права захищено.</p>
+      <p>Розроблено для навчальної лабораторної роботи</p>
+    </div>
+  </footer>
+
+
+<script src="../../js/scrol.js"></script>
+<script src="../../js/service.js"></script>
+</body>
+</html>

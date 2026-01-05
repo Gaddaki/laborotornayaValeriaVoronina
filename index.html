@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Valeri</title>
+<link href="https://fonts.googleapis.com/css2?family=Philosopher&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+
+	<!-- Подключение внешнего CSS файла -->
+	<link rel="stylesheet" href="css/style.css">
+
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <button class="nav-toggle" aria-label="Відкрити меню" aria-controls="main-nav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a class="logo" href="#logo">
+        <img src="img/logo.png" alt="Логотип готелю">
+        <span>Готель " Valeri "</span>
+      </a>
+      <nav id="main-nav" class="main-nav" aria-hidden="true">
+        <ul>
+          <li>
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="#logo">Головна</a>
+            </div>
+          </li>
+
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="#rooms" aria-haspopup="true" aria-expanded="false">Номери</a>
+            </div>
+            <ul id="submenu-rooms">
+              <li><a href="sait/room/luxe.html">Люкс</a></li>
+              <li><a href="sait/room/deluxe.html">Напівлюкс</a></li>
+              <li><a href="sait/room/standard.html">Стандарт</a></li>
+              <li><a href="sait/room/economy.html">Економ</a></li>
+            </ul>
+          </li>
+
+          <li class="has-submenu">
+            <!-- Кнопка "Послуги" ведет на начало блока услуг -->
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="#services" aria-haspopup="true" aria-expanded="false">Послуги</a>
+            </div>
+            <ul id="submenu-services">
+              <li><a href="sait/services/service.html#banya">Лазня</a></li>
+              <li><a href="sait/services/service.html#bassein">Басейн</a></li>
+              <li><a href="sait/services/service.html#bilyard">Більярд</a></li>
+              <li><a href="sait/services/service.html#bar">Наш бар</a></li>
+              <li><a href="sait/services/service.html#spa">СПА-центр</a></li>
+              <li><a href="sait/services/service.html#fitnes">Фітнес-зал</a></li>
+            </ul>
+          </li>
+          <li>
+            <div class="nav-link-wrapper">
+			  <a class="nav-link" href="sait/gallery/gallery.html">Галерея</a>
+			</div>
+		  </li>
+
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="sait/contacts/contact.html" aria-haspopup="true" aria-expanded="false">Контакти</a>
+            </div>
+            <ul id="submenu-contacts">
+              <li><a href="sait/contacts/contact.html">Зв'язатися з нами</a></li>
+              <li><a href="sait/contacts/request.html">Залишити заявку</a></li>
+              <li><a href="sait/contacts/where.html">Де ми</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </div>
+  </header>
+	<section class="LogoFon" id="logo">
+	  <div class="welcome-box hero-welcome reveal">
+		<h1>Ласкаво просимо до нашого готелю</h1>
+		<p>Комфорт, стиль і спокій — усе, що потрібно для вашого відпочинку.</p>
+		<p>Наш готель “ Valeri ” — це місце, де сучасний комфорт гармонійно поєднується з теплом домашньої атмосфери.</p>
+		<a href="#rooms" class="welcome-btn">Переглянути номери</a>
+	  </div>
+	</section>
+	
+	<hr class="section-line">
+	<section class="offers">
+	  <h2 class="offers-title">Наші пропозиції</h2>
+
+	  <div class="offers-container">
+		<div class="offer-card  reveal">
+		  <div class="offer-icon" aria-hidden="true">
+			<i class="fa-solid fa-champagne-glasses"></i>
+		  </div>
+		  <h3>Романтичний вікенд</h3>
+		  <p>Два дні у комфортному номері для двох із сніданком у ліжко, шампанським та SPA.</p>
+		  <button class="btn-details">Детальніше</button>
+		</div>
+
+		<div class="offer-card  reveal">
+		  <div class="offer-icon" aria-hidden="true">
+			<i class="fa-solid fa-people-roof"></i>
+		  </div>
+		  <h3>Сімейний відпочинок</h3>
+		  <p>Знижка -20% для сімей із дітьми, безкоштовне відвідування басейну та дитячої кімнати.</p>
+		  <button class="btn-details">Детальніше</button>
+		</div>
+
+		<div class="offer-card  reveal">
+		  <div class="offer-icon" aria-hidden="true">
+			<i class="fa-solid fa-briefcase"></i>
+		  </div>
+		  <h3>Бізнес-пакет</h3>
+		  <p>Зручні номери для відряджень, конференц-зал, швидкий Wi-Fi та ранній сніданок.</p>
+		  <button class="btn-details">Детальніше</button>
+		</div>
+	  </div>
+	  
+	</section>
+	
+	
+	<hr class="section-line">
+	
+	
+	<section class="rooms" id="rooms">
+
+	  <h2 class="rooms-title">Наші номери</h2>
+
+	  <div class="rooms-container">
+
+		<!-- Люкс -->
+		<div class="room-card  reveal">
+		  <img src="img/room/luxe/luxe2.jpg" alt="Номер Люкс">
+		  <div class="room-info">
+			<h3>Люкс</h3>
+			<p>Розкішний номер із просторою вітальнею, великим ліжком та панорамним видом на море.</p>
+			<a href="sait/room/luxe.html" class="btn-details">Детальніше</a>
+		  </div>
+		</div>
+
+		<!-- Напів-люкс -->
+		<div class="room-card  reveal">
+		  <img src="img/room/deluxe/deluxe2.jpg" alt="Номер Напів-люкс">
+		  <div class="room-info">
+			<h3>Напів-люкс</h3>
+			<p>Комфортний номер з видом на сад, м’яким ліжком і зоною відпочинку.</p>
+			<a href="sait/room/deluxe.html" class="btn-details">Детальніше</a>
+		  </div>
+		</div>
+
+		<!-- Стандарт -->
+		<div class="room-card  reveal">
+		  <img src="img/room/standart/standart3.jpg" alt="Номер Стандарт">
+		  <div class="room-info">
+			<h3>Стандарт</h3>
+			<p>Затишний номер із усім необхідним для комфортного відпочинку.</p>
+			<a href="sait/room/standard.html" class="btn-details">Детальніше</a>
+		  </div>
+		</div>
+
+		<!-- Економ -->
+		<div class="room-card  reveal">
+		  <img src="img/room/econom/econom3.jpg" alt="Номер Економ">
+		  <div class="room-info">
+			<h3>Економ</h3>
+			<p>Доступний номер для тих, хто цінує простоту, комфорт і вигідну ціну.</p>
+			<a href="sait/room/economy.html" class="btn-details">Детальніше</a>
+		  </div>
+		</div>
+
+	  </div>
+	</section>
+	
+
+	<hr class="section-line">
+	
+	
+	<section class="services-section" id="services">
+	  <h2 class="section-title">Наші послуги</h2>
+
+	  <!-- 1. СПА-центр -->
+	  <div class="service-block reveal">
+		<img src="img/service/spa/spa2.jpg" alt="SPA центр" class="service-image">
+		<div class="divider"></div>
+		<div class="service-content">
+		  <h3>СПА-центр</h3>
+		  <p>
+			Розслабтесь у нашому сучасному СПА-комплексі з сауною, джакузі та професійними масажами.
+			Ідеальне місце для відновлення сил і гармонії.
+		  </p>
+		  <a href="sait/services/service.html#spa" class="btn-more">Дізнатись більше</a>
+		</div>
+	  </div>
+
+	  <!-- 2. Басейн — текст зліва, картинка справа -->
+	  <div class="service-block reverse reveal">
+		<div class="service-content">
+		  <h3>Басейн</h3>
+		  <p>
+			Просторий басейн з підігрівом, зонами для відпочинку та баром біля води —
+			насолоджуйтесь комфортом у будь-яку пору року.
+		  </p>
+		  <a href="sait/services/service.html#bassein" class="btn-more">Дізнатись більше</a>
+		</div>
+		<div class="divider"></div>
+		<img src="img/service/pool/pool4.jpg" alt="Басейн" class="service-image">
+	  </div>
+
+	  <!-- 3. Ресторан -->
+	  <div class="service-block reveal">
+		<img src="img/service/bar/bar3.jpg" alt="Ресторан" class="service-image">
+		<div class="divider"></div>
+		<div class="service-content">
+		  <h3>Ресторан</h3>
+		  <p>
+			Насолоджуйтесь вишуканими стравами від нашого шеф-кухаря у затишній атмосфері з видом на природу.
+		  </p>
+		  <a href="sait/services/service.html#bar" class="btn-more">Дізнатись більше</a>
+		</div>
+	  </div>
+	  <div class="more-services">
+	    <a href="sait/services/service.html" class="btn-more btn-large">Багато інших послуг</a>
+	  </div>
+
+	</section>
+	
+	<hr class="section-line">
+	
+	
+	<section class="reviews" id="reviews">
+	  <h2 class="reviews-title">Відгуки гостей</h2>
+
+	  <div class="reviews-container">
+		<div class="review-card">
+		  <h3>Олена Коваль</h3>
+		  <p>Чудовий готель! Дуже чисто, затишно, персонал привітний і уважний. Обов’язково приїду ще.</p>
+		</div>
+
+		<div class="review-card">
+		  <h3>Іван Петренко</h3>
+		  <p>Смачна кухня, зручні номери та приємна атмосфера. Особливо сподобався басейн і СПА-зона.</p>
+		</div>
+
+		<div class="review-card">
+		  <h3>Марія Литвин</h3>
+		  <p>Відпочивали сім’єю — діти у захваті! Все продумано до дрібниць, дуже комфортно і тепло.</p>
+		</div>
+
+		<div class="review-card">
+		  <h3>Андрій Сидоренко</h3>
+		  <p>Чисті номери, уважний персонал, красивий вигляд з вікна. Гарне співвідношення ціни та якості!</p>
+		</div>
+
+		<div class="review-card">
+		  <h3>Катерина Мельник</h3>
+		  <p>Найкращий готель, у якому я була! Дякую за сервіс, привітність і чудову атмосферу!</p>
+		</div>
+
+		<div class="review-card">
+		  <h3>Дмитро Шевченко</h3>
+		  <p>Все на найвищому рівні! Сніданки дуже смачні, інтер’єр стильний, приємно повертатися.</p>
+		</div>
+	  </div>
+	</section>
+
+
+    <hr class="section-line">
+	
+	
+
+	<section class="thankyou-section" id="contact">
+	  <h2 class="thankyou-title">Дякуємо, що завітали до нас!</h2>
+
+	  <p class="thankyou-text">
+		Ми щиро вдячні вам за довіру та вибір нашого готелю.  
+		Наша команда завжди рада створювати для вас комфорт, тепло й гармонію під час відпочинку.  
+		Запрошуємо вас знову насолодитися спокоєм, розкішшю та гостинністю нашого комплексу.  
+		Ми піклуємось про кожного гостя, адже ви — наша натхненна історія!
+	  </p>
+
+	  <div class="contact-info">
+		<p><strong>Телефон:</strong> +38 (000) 123-45-67</p>
+		<p><strong>Email:</strong> info@hotel-example.com</p>
+	  </div>
+
+	  <a href="sait/contacts/contact.html" class="btn-contacts big-text">Наші повні контакти</a>
+
+	  <div class="social-links">
+		<a href="#" class="social-icon telegram" title="Telegram">
+		  <i class="fa-brands fa-telegram"></i>
+		</a>
+		<a href="#" class="social-icon facebook" title="Facebook">
+		  <i class="fa-brands fa-facebook-f"></i>
+		</a>
+		<a href="#" class="social-icon instagram" title="Instagram">
+		  <i class="fa-brands fa-instagram"></i>
+		</a>
+		<a href="#" class="social-icon viber" title="Viber">
+		  <i class="fa-brands fa-viber"></i>
+		</a>
+		<a href="#" class="social-icon whatsapp" title="WhatsApp">
+		  <i class="fa-brands fa-whatsapp"></i>
+		</a>
+	  </div>
+	</section>
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <h3>Готель "Valeri"</h3>
+      <p>Місце, де комфорт і затишок зустрічаються кожного дня.</p>
+    </div>
+
+    <div class="footer-center">
+      <ul class="footer-nav">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="sait/services/service.html">Послуги</a></li>
+        <li><a href="sait/contacts/contact.html">Контакти</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-right">
+      <p>Телефон: <a href="tel:+380001234567">+38 (000) 123-45-67</a></p>
+      <p>Email: <a href="mailto:info@hotel-example.com">info@hotel-example.com</a></p>
+    </div>
+  </div>
+
+  <hr class="footer-line">
+
+  <div class="footer-bottom">
+    <p>© 2025 Готель " Valeri ". Усі права захищено.</p>
+    <p>Розроблено для навчальної лабораторної роботи</p>
+  </div>
+</footer>
+
+	
+	
+	
+<!-- === МОДАЛЬНОЕ ОКНО === -->
+	<div id="modal-overlay" class="modal-overlay">
+	  <div class="modal-window">
+		<span class="close-modal">&times;</span>
+		<h3 class="modal-title">Назва пропозиції</h3>
+		<p class="modal-content">
+		  Тут з’явиться детальний опис пропозиції після натискання на кнопку “Детальніше”.
+		</p>
+	  </div>
+	</div>
+<!-- === МОДАЛЬНОЕ ОКНО === -->
+
+
+<script src="js/scrol.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Valeri — Залишити заявку</title>
+  <link href="https://fonts.googleapis.com/css2?family=Philosopher&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <button class="nav-toggle" aria-label="Відкрити меню" aria-controls="main-nav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a class="logo" href="../../index.html#logo">
+        <img src="../../img/logo.png" alt="Логотип готелю">
+        <span>Готель " Valeri "</span>
+      </a>
+      <nav id="main-nav" class="main-nav" aria-hidden="true">
+        <ul>
+          <li>
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../index.html#logo">Головна</a>
+            </div>
+          </li>
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../index.html#rooms" aria-haspopup="true" aria-expanded="false">Номери</a>
+            </div>
+            <ul>
+              <li><a href="../../sait/room/luxe.html">Люкс</a></li>
+              <li><a href="../../sait/room/deluxe.html">Напівлюкс</a></li>
+              <li><a href="../../sait/room/standard.html">Стандарт</a></li>
+              <li><a href="../../sait/room/economy.html">Економ</a></li>
+            </ul>
+          </li>
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../index.html#services" aria-haspopup="true" aria-expanded="false">Послуги</a>
+            </div>
+            <ul>
+              <li><a href="../../sait/services/service.html#banya">Лазня</a></li>
+              <li><a href="../../sait/services/service.html#bassein">Басейн</a></li>
+              <li><a href="../../sait/services/service.html#bilyard">Більярд</a></li>
+              <li><a href="../../sait/services/service.html#bar">Наш бар</a></li>
+              <li><a href="../../sait/services/service.html#spa">СПА-центр</a></li>
+              <li><a href="../../sait/services/service.html#fitnes">Фітнес-зал</a></li>
+            </ul>
+          </li>
+          <li>
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../sait/gallery/gallery.html">Галерея</a>
+            </div>
+          </li>
+          <li class="has-submenu">
+            <div class="nav-link-wrapper">
+              <a class="nav-link" href="../../sait/contacts/contact.html" aria-haspopup="true" aria-expanded="false">Контакти</a>
+            </div>
+            <ul>
+              <li><a href="../../sait/contacts/contact.html">Зв'язатися з нами</a></li>
+              <li><a href="../../sait/contacts/request.html">Залишити заявку</a></li>
+              <li><a href="../../sait/contacts/where.html">Де ми</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contact-page">
+    <section class="intro-section fade-element">
+      <div class="container">
+        <h1>Залишити заявку</h1>
+        <p>
+          Розкажіть нам про ваші побажання щодо проживання або послуг — ми підготуємо персональну пропозицію.
+          Команда швидко зв’яжеться з вами та допоможе з бронюванням чи відповідями на запитання.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-section fade-element">
+      <div class="container">
+        <div class="contact-form-card">
+          <h2 class="form_two">Форма заявки</h2>
+          <p class="form_two">Заповніть поля нижче, і ми зв’яжемося з вами найближчим часом.</p>
+          <form id="requestForm" class="contact-form">
+            <div class="form-group">
+              <input type="text" id="req-name" name="name" required placeholder="Ваше ім’я">
+            </div>
+            <div class="form-group">
+              <input type="tel" id="req-phone" name="phone" required placeholder="Номер телефону">
+            </div>
+            <div class="form-group">
+              <input type="email" id="req-email" name="email" placeholder="Електронна пошта (необов’язково)">
+            </div>
+            <div class="form-group">
+              <textarea id="req-message" name="message" rows="4" placeholder="Що саме вас цікавить?"></textarea>
+            </div>
+            <button type="submit" class="btn">Надіслати заявку</button>
+          </form>
+          <p class="form_two">* Надсилаючи форму, ви погоджуєтесь із політикою конфіденційності готелю “Затишок”.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <h3>Готель " Valeri "</h3>
+        <p>Місце, де комфорт і затишок зустрічаються кожного дня.</p>
+      </div>
+      <div class="footer-center">
+        <ul class="footer-nav">
+        <li><a href="../../index.html#logo">Головна</a></li>
+        <li><a href="../../sait/services/service.html">Послуги</a></li>
+        <li><a href="../../sait/contacts/contact.html">Контакти</a></li>
+        </ul>
+      </div>
+      <div class="footer-right">
+        <p>Телефон: <a href="tel:+380001234567">+38 (000) 123-45-67</a></p>
+        <p>Email: <a href="mailto:info@hotel-example.com">info@hotel-example.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/scrol.js"></script>
+  <script src="../../js/contact.js"></script>
+</body>
+</html>
